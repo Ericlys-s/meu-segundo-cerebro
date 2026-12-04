@@ -49,7 +49,7 @@ A intenção foi orientar as respostas para uma abordagem técnica, voltada à m
 
 ## 5. Material complementar
 
-- [`materiais/mapa-mental.png`](materiais/mapa-mental.png) — mapa mental gerado no NotebookLM. Ele organiza os tópicos “Compósitos Biónicos de CNTs e Levedura” (processo de fabricação e propriedades mecânicas, elétricas e ópticas) e “Chichas Tradicionais do Equador”.
+- - [mapa-mental.png](mapa-mental.png) — mapa mental gerado no NotebookLM. — mapa mental gerado no NotebookLM. Ele organiza os tópicos “Compósitos Biónicos de CNTs e Levedura” (processo de fabricação e propriedades mecânicas, elétricas e ópticas) e “Chichas Tradicionais do Equador”.
 
 ## 6. Notebook compartilhado
 
